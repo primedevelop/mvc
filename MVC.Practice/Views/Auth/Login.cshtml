@@ -1,0 +1,21 @@
+﻿@model MVC.Practice.Models.Auth.LoginModel
+
+<form asp-action="Login" asp-controller="Auth" method="post">
+
+    <div class="mb-3">
+        <label>Username</label>
+        <input asp-for="UserName" class="form-control" />
+        <span asp-validation-for="UserName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Password</label>
+        <input asp-for="Password" type="password" class="form-control" />
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Login
+    </button>
+
+</form>
